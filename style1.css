@@ -1,0 +1,40 @@
+body {
+    background-color: #f8f9fa; 
+}
+
+.table-container {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+
+.gallery-title {
+  padding-top: 20px;
+  padding-bottom: 0; 
+  text-align: center;
+  margin-top: 15px;     
+  margin-bottom: 5px;   
+  font-weight: bold;
+  color: #000000;
+  line-height: 1.1;     
+}
+
+.text-neon {
+    font-size: 40px;
+    font-weight: bold;
+    color: #288ada; 
+}
+
+.navbar-brand {
+    font-size: 20px; 
+    font-weight: bold; 
+}
+
+
+span { 
+    font-size: 25px; 
+    font-weight: bold; 
+    color: #288ada; 
+}
